@@ -1,4 +1,4 @@
-According to the iOS decompilation, these are the classes and functions we're dealing with:
+According to the iOS assembly, these are the classes and functions we're dealing with:
 
 ***
 ClapperManager
