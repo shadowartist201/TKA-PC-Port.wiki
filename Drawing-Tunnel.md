@@ -34,3 +34,5 @@ if (hue_ > 360f) {
     1080f = 0f - 1080f;
 }
 ```
+
+Edit: Making each star a different color also makes the colors change too fast, meaning you can't see the gradient. Attempts to add delays causes the entire game to shudder.
