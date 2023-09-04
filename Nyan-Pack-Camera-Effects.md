@@ -1,4 +1,4 @@
-According to the iOS decompilation, Nyan Pack's choreography has 3 camera effects:
+According to the iOS assembly, Nyan Pack's choreography has 3 camera effects:
 * doCameraFlipRotating()
 * doCameraFlipVertical()
 * doCameraInvertCrazy()
