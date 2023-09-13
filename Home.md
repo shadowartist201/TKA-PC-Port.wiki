@@ -1,8 +1,8 @@
 This is a wiki for status updates on various parts of the project. I will try to keep this updated.
 
 Android:
-* Game isn't centered on screen. This is messing up touch input and causes the activation zones to be somewhere else. Unsure what the root cause is.
-* Hiding status bar still leaves an empty spot where the bar used to be, which shifts the game down by 20px. Maybe this can be fixed by redrawing the game after the status bar is hidden?
+* Game is now centered properly. Touch input works as intended.
+* Need to create back button to go from Stage Select to Main Menu.
 
 Nyan Pack:
 * I have no idea how to get a rainbow gradient on the tunnel.
@@ -14,8 +14,7 @@ Nyan Pack:
   * Currently missing some important values for letter placement and velocity.
 
 Popaganda Pack:
-* The effect files can't be saved here. They need to be rewritten but I don't know anything about shaders. Hoping the source code shows up eventually.
-  * The .cso (Compiled Shader Object) files could theoretically be decompiled if we had a reference for ps_2_0 DirectX assembly instructions.
+* Rewriting the shaders.
 
 Full Screen/Resolution Change:
 * Full screen seems to work.
