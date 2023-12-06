@@ -35,4 +35,4 @@ if (hue_ > 360f) {
 }
 ```
 
-Edit: Making each star a different color also makes the colors change too fast, meaning you can't see the gradient. Attempts to add delays causes the entire game to shudder.
+Edit: Making each star a different color also makes the colors change too fast, meaning you can't see the gradient. Attempts to add delays causes the entire game to stutter.
