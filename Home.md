@@ -5,7 +5,7 @@ Android:
 * Need to create back button to go from Stage Select to Main Menu.
 
 Nyan Pack:
-* I have no idea how to get a rainbow gradient on the tunnel. Maybe do [an effect overlay](https://www.shadertoy.com/view/DtVBRh) since I can't do rapid color switching due to every star being the same color.
+* I have no idea how to get a rainbow gradient on the tunnel. Maybe do [an effect overlay](https://www.shadertoy.com/view/DlBfDh) since I can't do rapid color switching due to every star being the same color.
 * The flipping camera effect is too stiff. It needs a flipping motion instead of suddenly switching to upside down.
   * I'm unsure if this is possible in XNA as the iOS version uses a different engine.
 * The rotating camera effect may be taking too long. The iOS decompilation is extremely vague about how long this is supposed to take.
