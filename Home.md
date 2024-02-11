@@ -12,7 +12,7 @@ Nyan Pack:
 * The rainbow overlay effect honestly confuses me. It looks like the camera goes negative then overlays a rainbow gradient, but I did this and it still doesn't look right. Maybe there's a change to the alpha values to make them look dark?
 
 Popaganda Pack:
-* Rewriting the shaders. Two left.
+* Shaders rewritten. May need some slight tweaking.
 
 Full Screen/Resolution Change:
 * Full screen seems to work.
