@@ -4,6 +4,9 @@ Android:
 * Game is now centered properly. Touch input works as intended.
 * Need to create back button to go from Stage Select to Main Menu.
 
+OpenGL:
+* Shaders don't behave properly in OpenGL.
+
 Nyan Pack:
 * I have no idea how to get a rainbow gradient on the tunnel. Maybe do [an effect overlay](https://www.shadertoy.com/view/DlBfDh) since I can't do rapid color switching due to every star being the same color.
 * The flipping camera effect is too stiff. It needs a flipping motion instead of suddenly switching to upside down.
@@ -14,6 +17,7 @@ Nyan Pack:
 Popaganda Pack:
 * Shaders rewritten. May need some slight tweaking.
 
-Full Screen/Resolution Change:
+Main Game:
 * Full screen seems to work.
 * Upscaling and downscaling require more testing, but nothing is breaking so far.
+* Save system needs to be implemented.
