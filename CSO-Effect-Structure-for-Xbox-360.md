@@ -36,5 +36,5 @@ CSO Section 4:
 - 64 bytes of something
 - 52 bytes of something (settings?)
 - Shader data section, probably bytecode
-- 12 byte footer
+- 12 byte footer, always `0x00 0x00 0x00`
 
