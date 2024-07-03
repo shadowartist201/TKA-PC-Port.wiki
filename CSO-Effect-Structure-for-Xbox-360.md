@@ -35,6 +35,6 @@ CSO Section 4:
 - 4 byte integer, size of shader data
 - 64 bytes of something
 - 52 bytes of something (settings?)
-- Shader data section
+- Shader data section, probably bytecode
 - 12 byte footer
 
